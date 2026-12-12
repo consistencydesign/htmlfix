@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stardom Academy</title>
+</head>
+<body>
+  <header>
+    <h1>Stardom Academy</h1>
+  </header>
+
+  <main>
+    <h2>Welcome to our learning centre</h2>
+    <p>We provide practical lessons for learners of all levels.</p>
+    <p>Explore our <a href="pages/courses.html">courses</a> and
+       <a href="contact.html">contact page</a>.</p>
+
+    <section>
+      <h2>Our learning approach</h2>
+      <p>We combine classroom teaching with practical activities.</p>
+      <img src="img/learners-in-a-classroom.jpg" alt="Learners taking part in a classroom lesson" width="600">
+    </section>
+
+    <section>
+      <h2>Register for updates</h2>
+      <form action="submit.php" method="post">
+        <label for="student-name">Full name</label>
+        <input type="text" id="student-name" name="student_name" required>
+
+        <label for="email">Email address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="course">Choose a course</label>
+        <select id="course" name="course">
+          <option value="html">HTML Fundamentals</option>
+          <option value="css">CSS Fundamentals</option>
+        </select>
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Stardom Academy</p>
+  </footer>
+</body>
+</html>
